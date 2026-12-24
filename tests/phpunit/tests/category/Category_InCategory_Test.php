@@ -8,7 +8,7 @@
  *
  * @covers ::in_category
  */
-class Tests_Category_InCategory extends WP_UnitTestCase {
+class Category_InCategory_Test extends WP_UnitTestCase {
 
 	/**
 	 * Assigned category object.

@@ -9,7 +9,7 @@
  *
  * @coversDefaultClass Walker_CategoryDropdown
  */
-class Tests_Category_Walker_CategoryDropdown extends WP_UnitTestCase {
+class Category_WalkerCategoryDropdown_Test extends WP_UnitTestCase {
 
 	/**
 	 * Creates a category object without touching the database.

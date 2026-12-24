@@ -8,7 +8,7 @@
  *
  * @covers ::get_tags
  */
-class Tests_Category_GetTags extends WP_UnitTestCase {
+class Category_GetTags_Test extends WP_UnitTestCase {
 
 	/**
 	 * Post ID.

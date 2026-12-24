@@ -6,7 +6,7 @@
  *
  * @covers ::get_category_link
  */
-class Tests_Category_GetCategoryLink extends WP_UnitTestCase {
+class Category_GetCategoryLink_Test extends WP_UnitTestCase {
 	public function set_up() {
 		parent::set_up();
 

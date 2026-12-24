@@ -8,7 +8,7 @@
  *
  * @covers ::get_category
  */
-class Tests_Category_GetCategory extends WP_UnitTestCase {
+class Category_GetCategory_Test extends WP_UnitTestCase {
 
 	/**
 	 * Parent category ID.

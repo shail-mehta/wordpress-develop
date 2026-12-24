@@ -6,7 +6,7 @@
  *
  * @covers ::get_the_category_by_ID
  */
-class Tests_Category_GetTheCategoryById extends WP_UnitTestCase {
+class Category_GetTheCategoryById_Test extends WP_UnitTestCase {
 	public function test_success() {
 		$c = self::factory()->category->create(
 			array(

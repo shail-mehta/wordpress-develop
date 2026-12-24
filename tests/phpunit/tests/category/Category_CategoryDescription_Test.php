@@ -6,7 +6,7 @@
  *
  * @covers ::category_description
  */
-class Tests_Category_CategoryDescription extends WP_UnitTestCase {
+class Category_CategoryDescription_Test extends WP_UnitTestCase {
 	public function test_success_query_by_id() {
 		$description = 'Foo';
 		$c           = self::factory()->category->create(

@@ -6,7 +6,7 @@
  *
  * @covers ::get_categories
  */
-class Tests_Category_GetCategories extends WP_UnitTestCase {
+class Category_GetCategories_Test extends WP_UnitTestCase {
 	/**
 	 * @ticket 36227
 	 */

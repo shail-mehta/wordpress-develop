@@ -8,7 +8,7 @@
  *
  * @covers ::sanitize_category_field
  */
-class Tests_Category_SanitizeCategoryField extends WP_UnitTestCase {
+class Category_SanitizeCategoryField_Test extends WP_UnitTestCase {
 
 	/**
 	 * Arbitrary category ID passed to the function.

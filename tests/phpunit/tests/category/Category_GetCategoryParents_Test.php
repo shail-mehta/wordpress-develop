@@ -6,7 +6,7 @@
  *
  * @covers ::get_category_parents
  */
-class Tests_Category_GetCategoryParents extends WP_UnitTestCase {
+class Category_GetCategoryParents_Test extends WP_UnitTestCase {
 	protected $c1;
 	protected $c2;
 

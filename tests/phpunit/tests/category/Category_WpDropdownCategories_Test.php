@@ -5,7 +5,7 @@
  *
  * @covers ::wp_dropdown_categories
  */
-class Tests_Category_WpDropdownCategories extends WP_UnitTestCase {
+class Category_WpDropdownCategories_Test extends WP_UnitTestCase {
 	/**
 	 * @ticket 30306
 	 */

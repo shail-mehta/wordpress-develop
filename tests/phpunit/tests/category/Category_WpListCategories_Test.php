@@ -6,7 +6,7 @@
  *
  * @covers ::wp_list_categories
  */
-class Tests_Category_WpListCategories extends WP_UnitTestCase {
+class Category_WpListCategories_Test extends WP_UnitTestCase {
 	public function test_class() {
 		$c = self::factory()->category->create();
 

@@ -8,7 +8,7 @@
  *
  * @covers ::cat_is_ancestor_of
  */
-class Tests_Category_CatIsAncestorOf extends WP_UnitTestCase {
+class Category_CatIsAncestorOf_Test extends WP_UnitTestCase {
 
 	/**
 	 * Grandparent category ID.
